@@ -79,8 +79,11 @@ Thus 73 of 74 are not candidates for a new structurally fixed value (historical 
 outputs. The one law candidate left is a conditional CP prediction, also a worked example on the card. By the same rule
 our own electron–gravity relation loses its historical exemption and is filed as an output of the electroweak history
 until a mechanism bridges it; its registered forward predictions stay testable, and one of them, the neutrino mass sum,
-is currently under pressure within ΛCDM (about 2.8σ in [the October 2026 paper](https://doi.org/10.5281/zenodo.23157146)).
-The historical yes-branch criterion was met on recognized cases; blind positive controls remain open.
+is under pressure from cosmology ([state of December 2026](https://research.oldrich.me/facts/#facts-6)).
+The historical yes-branch criterion was met on recognized cases. The procedure has a blind spot: by rule it refuses every value that
+accepted theory takes as a free input, so for such values a refusal is no evidence that no law exists.
+In a blind test on 36 invented worlds (26 December 2026, the same three model families, rules frozen beforehand) it found 5 of 18 laws and
+none of the 7 whose value theory takes as a free input, and it accepted 2 of 18 that were no laws.
 
 ## Calibrations: v3 failed, v4 tested the repair
 
@@ -127,6 +130,10 @@ It recomputes the v3, v4 and round-2 reliability coefficients, the recognized hi
 counts and tails, the story rates, the lineup ranks and the route-index counts printed in the paper, with no network
 access and no model sessions. Historical missing sham receipts and absent per-route class assignments are disclosed,
 not replaced by synthetic data.
+
+The data of the later controls (64 invented cases, table screen, repeated census) are a record of their own; they do not
+measure how well the procedure finds unknown laws:
+[doi:10.5281/zenodo.23367024](https://doi.org/10.5281/zenodo.23367024).
 
 ## Citation
 
