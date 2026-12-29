@@ -3,7 +3,8 @@
 When physics measures a number very precisely, is that number fixed by a law of nature, or is it a shadow?
 Many measured values depend on a frame, an epoch, a convention, a history or a choice of model: they are projections of an invariant whole.
 This paper states that whole-first view, then tests a procedure that asks, before any formula is fitted, which numbers could be fixed by structure.
-Applied to 74 entries our own programme had collected, mostly precisely measured constants, it leaves just one conditional law candidate and files even our own gravity formula as a product of history.
+Applied to 74 entries our own programme had collected, mostly precisely measured constants, it leaves just one conditional law candidate, also a worked example of the test, and files even our own gravity formula as a product of history.
+A refusal is no evidence that no law exists: the test has a measured blind spot (see the census below).
 The v3 registered reliability test failed (α = 0.0955), with its cause located; a separately preregistered v4 repeat on 60 fresh quantities gave α = 1. The historical arm reached 6/6 positives and 0/5 false positives on recognized cases.
 The thesis, the test, its failures and its philosophical limits are presented together.
 
@@ -24,7 +25,8 @@ On [research.oldrich.me](https://research.oldrich.me/shadow/):
 
 A 3 min 24 s film for everyone: why a precisely measured number can still be a shadow, the four questions of the test,
 what happened to 74 numbers, the one left for a new law, and where our own gravity formula landed. On-screen text in
-English; works without sound.
+English; works without sound. One limit is not in the film: the test cannot recognise a law behind a number that today's theory
+takes as given, so its refusal does not mean that no such law exists.
 [Watch it on research.oldrich.me](https://research.oldrich.me/shadow/#film) ·
 [download the MP4 (10 MB)](https://github.com/oldrich-research/shadow-or-law/releases/download/paper-2026-10/shadow-film.mp4)
 (an asset of the release `paper-2026-10`).
@@ -62,7 +64,8 @@ It is not a theorem forbidding every possible future mechanism.
 
 ## Census at a glance
 
-All 74 rows, mostly precision constants, were re-graded blind by three model families and adjudicated by us.
+All 74 rows, mostly precision constants, were re-graded with card v3 by three model families, blind to our earlier labels and to each other.
+We adjudicated the 26 rows where the majority departed from the earlier label or there was no majority.
 They are a programme-built sample, sometimes bundled and overlapping, not a probability sample of physics.
 
 | Disposition | Adjudicated | Historical |
@@ -78,8 +81,9 @@ They are a programme-built sample, sometimes bundled and overlapping, not a prob
 Thus 73 of 74 are not candidates for a new structurally fixed value (historical grading: 61); 54 are projection-type
 outputs. The one law candidate left is a conditional CP prediction, also a worked example on the card. By the same rule
 our own electron–gravity relation loses its historical exemption and is filed as an output of the electroweak history
-until a mechanism bridges it; its registered forward predictions stay testable, and one of them, the neutrino mass sum,
-is under pressure from cosmology ([state of December 2026](https://research.oldrich.me/facts/#facts-6)).
+until a mechanism bridges it. Better measurements of `G` can refute it. The higher of the two neutrino mass sums, outside the
+observational limits within ΛCDM ([state of December 2026](https://research.oldrich.me/facts/#facts-6)), rests on further
+assumptions of the wider programme and does not follow from the relation alone.
 The historical yes-branch criterion was met on recognized cases. The procedure has a blind spot: by rule it refuses every value that
 accepted theory takes as a free input, so for such values a refusal is no evidence that no law exists.
 In a blind test on 36 invented worlds (26 December 2026, the same three model families, rules frozen beforehand) it found 5 of 18 laws and
