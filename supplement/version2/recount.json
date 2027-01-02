@@ -1,0 +1,137 @@
+{
+ "rows": 74,
+ "at least two of three votes against candidacy": 73,
+ "all three votes against candidacy": 72,
+ "two against, one for; one against, two for": "(['c62'], ['c56'])",
+ "same non-candidate label by majority": 69,
+ "three different votes": [
+  "c15",
+  "c17",
+  "c48",
+  "c62"
+ ],
+ "labels printed for them": [
+  "EPOCH-DEPENDENT",
+  "ALREADY-GOVERNED",
+  "NOT-YET-A-QUANTITY",
+  "NOT-YET-A-QUANTITY"
+ ],
+ "rows with a candidate vote": [
+  "c56",
+  "c62"
+ ],
+ "same candidate label by majority": [
+  "c56"
+ ],
+ "printed against the majority's label": [
+  "c01",
+  "c23"
+ ],
+ "adjudicated not a candidate": 73,
+ "adjudicated history": 40,
+ "rows touched by examples of the card": "(27, True)",
+ "agreement on the other 47": "4467/6847",
+ "round 3 items": 60,
+ "round 3 agreement": "189/1979",
+ "stops at the units (M; with controls)": "(43, 45)",
+ "of them with one sentence": 40,
+ "stops shared by all three": [
+  "q33",
+  "q39",
+  "q56"
+ ],
+ "M stopped alone": 39,
+ "M and one other": [
+  "q20"
+ ],
+ "round 4 items with one label from all three": "(60, 60)",
+ "round 4 labels": {
+  "OUTPUT-OF-HISTORY": 41,
+  "EPOCH-DEPENDENT": 10,
+  "CONVENTION-BOUND": 6,
+  "ALREADY-GOVERNED": 3
+ },
+ "step 5 reached": [
+  3,
+  3,
+  3
+ ],
+ "unit-bearing items: with a form, definition, epoch": "(43, 32, 6, 5)",
+ "those that passed name a form": true,
+ "candidates by majority among six and five": "(6, 0)",
+ "recognised": [
+  11,
+  11,
+  11
+ ],
+ "the phrase reproduces the key": true,
+ "ratios of successive gaps": [
+  0.82,
+  1.89,
+  2.44,
+  1.88,
+  1.8,
+  2.23
+ ],
+ "values in the range of the targets; zero; undefined": "(8684, 309, 25)",
+ "hits as stored": [
+  148,
+  849,
+  1614,
+  3272
+ ],
+ "hits without products of rounding": [
+  144,
+  822,
+  1568,
+  3170
+ ],
+ "selected stories": [
+  13,
+  87,
+  140
+ ],
+ "narrow: share of hits": 0.8290816326530612,
+ "narrow: integrated": 1.0366102267727657,
+ "medium: share of hits": 5.548469387755102,
+ "medium: integrated": 5.145013400019373,
+ "wide: share of hits": 8.928571428571429,
+ "wide: integrated": 8.25484408033027,
+ "medium as stored": 4.999852560090532,
+ "interval": [
+  4.47,
+  6.8
+ ],
+ "ceiling": 19,
+ "narrow window: stories": 6,
+ "narrow window: integrated": 5.130588649514842,
+ "one-sided sigma for 1, 6, 12 searches": [
+  2.15,
+  1.34,
+  0.94
+ ],
+ "our formula in the search, ppm": 1.8539024855268593,
+ "five functions, ppm of G": [
+  1.84,
+  9.76,
+  -6.09,
+  1.52,
+  -21.97
+ ],
+ "five functions, standard uncertainties": [
+  0.08,
+  0.43,
+  -0.27,
+  0.07,
+  -0.98
+ ],
+ "hadronic part of a_e over the uncertainty of a_e": 9,
+ "H(2.2)/H0": 3.3,
+ "in dex": 0.5210208417215643,
+ "difference in observed acceleration at 0.01, 1, 100 a0, dex": [
+  0.25,
+  0.18,
+  0.002
+ ],
+ "cold dark matter share of matter, per cent": 84
+}

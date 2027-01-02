@@ -1,6 +1,6 @@
-# Corrected reliability test v4
+# Reliability round 4 (v4)
 
-Separately preregistered repeat: final disposition and steps 1, 2, 5 alpha = 1 exactly; 60/60 unanimous. Historical S=6/6, F=0/5; every case recognized, not blind discrimination. v3 remains FAIL.
+Observed: final disposition and steps 1, 2, 5 alpha = 1 exactly; 60/60 unanimous; step 5 was reached on three items only. By its own protocol the run is void (only seal after the wording trial, no addendum), so this is no passed test. Historical arm S=6/6, F=0/5 on cases we reconstructed, at least four with errors; every case recognized, and a phrase in the dossiers gives the key away. v3 remains FAIL. See `../ERRATA.md`.
 
 Run scoring/v4_run.py primary and hist through the top-level reproduce.py. Unchanged checksum-pinned scorer reused from ../reliability/historical/. Draw sources are the original v3 pool, exclusions, sample, controls, quantity data and dossier definitions in draw-inputs/. Exclusion-source paths made relative; names and rules unchanged. Checker rebuilds sample/items/keys and all66 dossiers byte-for-byte. Protocol and construction logs retain scientific choices; transport identities omitted. Original seal_v4.json hashes original artifacts; provenance.json records every original and packaged hash. PACKAGE_SEAL.json verifies curated artifacts; seal_v4.py rebuilds a new seal, never the historical timestamp. JSON transport envelopes replaced by verbatim .reply.txt response files; existing verdict markdown remains authoritative. Validity receipts retain models, completion and sealed-path-only facts, not raw tool histories.
 

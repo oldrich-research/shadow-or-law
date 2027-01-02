@@ -1,0 +1,202 @@
+{
+ "rows in the range of the targets": 8684,
+ "verdicts": {
+  "confirmed": 8350,
+  "zero": 309,
+  "undefined": 25
+ },
+ "windows": {
+  "1.85 ppm": {
+   "as stored": {
+    "hits": 148,
+    "selected stories": {
+     "narrow": 1,
+     "medium": 6,
+     "wide": 10
+    },
+    "share of hits, per cent": {
+     "narrow": 0.6756756756756757,
+     "medium": 4.054054054054054,
+     "wide": 6.756756756756757
+    },
+    "integrated share, per cent": {
+     "narrow": 0.9972253822672402,
+     "medium": 4.986126911333428,
+     "wide": 7.977803058135146
+    },
+    "medium, 95 per cent interval": [
+     1.5020711042829304,
+     8.614914590990526
+    ],
+    "ceiling of the likelihood ratio": 20.055646753134333
+   },
+   "without residues": {
+    "hits": 144,
+    "selected stories": {
+     "narrow": 1,
+     "medium": 6,
+     "wide": 10
+    },
+    "share of hits, per cent": {
+     "narrow": 0.6944444444444444,
+     "medium": 4.166666666666667,
+     "wide": 6.944444444444445
+    },
+    "integrated share, per cent": {
+     "narrow": 1.026117729903539,
+     "medium": 5.130588649514842,
+     "wide": 8.208941839225457
+    },
+    "medium, 95 per cent interval": [
+     1.5442109136087414,
+     8.848289652973124
+    ],
+    "ceiling of the likelihood ratio": 19.49094087078218
+   }
+  },
+  "11.24 ppm": {
+   "as stored": {
+    "hits": 849,
+    "selected stories": {
+     "narrow": 8,
+     "medium": 42,
+     "wide": 67
+    },
+    "share of hits, per cent": {
+     "narrow": 0.9422850412249706,
+     "medium": 4.946996466431095,
+     "wide": 7.8916372202591285
+    },
+    "integrated share, per cent": {
+     "narrow": 1.001881155279242,
+     "medium": 4.9948132154179445,
+     "wide": 8.000456681261387
+    },
+    "medium, 95 per cent interval": [
+     3.588284259326978,
+     6.6283685767641085
+    ],
+    "ceiling of the likelihood ratio": 20.020768682865036
+   },
+   "without residues": {
+    "hits": 822,
+    "selected stories": {
+     "narrow": 8,
+     "medium": 42,
+     "wide": 67
+    },
+    "share of hits, per cent": {
+     "narrow": 0.9732360097323601,
+     "medium": 5.109489051094891,
+     "wide": 8.150851581508515
+    },
+    "integrated share, per cent": {
+     "narrow": 1.0310478589035175,
+     "medium": 5.140221915786309,
+     "wide": 8.233365492502744
+    },
+    "medium, 95 per cent interval": [
+     3.706939513702244,
+     6.844089877796764
+    ],
+    "ceiling of the likelihood ratio": 19.454412988063147
+   }
+  },
+  "22.47 ppm": {
+   "as stored": {
+    "hits": 1614,
+    "selected stories": {
+     "narrow": 13,
+     "medium": 87,
+     "wide": 140
+    },
+    "share of hits, per cent": {
+     "narrow": 0.80545229244114,
+     "medium": 5.390334572490707,
+     "wide": 8.674101610904584
+    },
+    "integrated share, per cent": {
+     "narrow": 1.007363420302525,
+     "medium": 4.999852560090532,
+     "wide": 8.021942820990917
+    },
+    "medium, 95 per cent interval": [
+     4.339647177316596,
+     6.606734172977226
+    ],
+    "ceiling of the likelihood ratio": 20.00058977702921
+   },
+   "without residues": {
+    "hits": 1568,
+    "selected stories": {
+     "narrow": 13,
+     "medium": 87,
+     "wide": 140
+    },
+    "share of hits, per cent": {
+     "narrow": 0.8290816326530612,
+     "medium": 5.548469387755102,
+     "wide": 8.928571428571429
+    },
+    "integrated share, per cent": {
+     "narrow": 1.0366102267727657,
+     "medium": 5.145013400019373,
+     "wide": 8.25484408033027
+    },
+    "medium, 95 per cent interval": [
+     4.467641321437402,
+     6.799266928122812
+    ],
+    "ceiling of the likelihood ratio": 19.436295345629897
+   }
+  },
+  "44.95 ppm": {
+   "as stored": {
+    "hits": 3272,
+    "selected stories": {
+     "narrow": 28,
+     "medium": 151,
+     "wide": 253
+    },
+    "share of hits, per cent": {
+     "narrow": 0.8557457212713936,
+     "medium": 4.614914425427873,
+     "wide": 7.732273838630807
+    },
+    "integrated share, per cent": {
+     "narrow": 1.0193820961358084,
+     "medium": 5.045394221682701,
+     "wide": 8.011794811850985
+    },
+    "medium, 95 per cent interval": [
+     3.9216008735557804,
+     5.390720547176793
+    ],
+    "ceiling of the likelihood ratio": 19.820056789665244
+   },
+   "without residues": {
+    "hits": 3170,
+    "selected stories": {
+     "narrow": 28,
+     "medium": 151,
+     "wide": 253
+    },
+    "share of hits, per cent": {
+     "narrow": 0.8832807570977917,
+     "medium": 4.763406940063091,
+     "wide": 7.981072555205047
+    },
+    "integrated share, per cent": {
+     "narrow": 1.0480700526946045,
+     "medium": 5.187384208364152,
+     "wide": 8.23726671526349
+    },
+    "medium, 95 per cent interval": [
+     4.048236700090896,
+     5.563446063720087
+    ],
+    "ceiling of the likelihood ratio": 19.27753873305928
+   }
+  }
+ }
+}

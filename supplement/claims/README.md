@@ -2,8 +2,8 @@
 
 Curated research artifact; CC-BY-4.0. Source hash and adaptation: root provenance.json.
 
-`CLAIM_REGISTER.tsv` is the complete 158-claim register of the paper with grades; Appendix F of the paper prints its 67
-core cards. The register has one card per core claim (`C01`–`C67`), operational role (`ROLE-1`–`ROLE-7`), methodological
+`CLAIM_REGISTER.tsv` is the complete 164-claim register of the paper with grades; Appendix F of the paper prints its 73
+core cards. The register has one card per core claim (`C01`–`C73`), operational role (`ROLE-1`–`ROLE-7`), methodological
 guard (`MOVE-1`–`MOVE-10`) and historical census row (`ROW-c01`–`ROW-c74`, rows c01–c74 of Appendix A), each with its
 grade and standing.
 
